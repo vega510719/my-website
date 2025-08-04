@@ -1,0 +1,62 @@
+/* 全局样式 */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* 设置一个更美观的字体 */
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* 居中并设置最大宽度 */
+main {
+    max-width: 800px;
+    margin: 20px auto; /* 上下20px边距，左右自动（实现居中） */
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px; /* 圆角 */
+    box-shadow: 0 0 10px rgba(0,0,0,0.1); /* 添加阴影 */
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+h1, h2 {
+    color: #333;
+}
+
+section {
+    margin-bottom: 20px; /* 每个区域下方的间距 */
+}
+
+#about-me img {
+    display: block; /* 让图片独占一行 */
+    margin: 10px auto; /* 居中图片 */
+    border-radius: 50%; /* 将图片裁剪为圆形 */
+}
+
+ul {
+    list-style-type: disc; /* 使用实心圆点列表 */
+    padding-left: 20px;
+}
+
+a {
+    color: #007BFF; /* 设置链接颜色 */
+    text-decoration: none; /* 去掉下划线 */
+}
+
+a:hover {
+    text-decoration: underline; /* 鼠标悬停时显示下划线 */
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+    font-size: 0.9em;
+    color: #777;
+}
